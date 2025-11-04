@@ -1,0 +1,24 @@
+A//single inheritance
+#include<iostream>
+using namespace std;
+class Vehicle{
+	public :
+     void startEngine()
+	{
+		cout<<"Engine is started"<<endl;
+	}
+};
+class bike {
+	public:
+ speed()
+	{
+		cout<<"bike moving fast"<<endl;
+	}
+};
+int main()
+{
+	 bike b1;
+	 
+     
+	return 0;
+}
